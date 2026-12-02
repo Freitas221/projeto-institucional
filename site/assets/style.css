@@ -181,3 +181,37 @@ ul {
   width: 20px; 
   height: 20px; 
 }
+
+.logo-text {
+  display: flex; 
+  flex-direction: column; 
+  line-height: 1.2; 
+}
+
+.logo-text strong {
+  color: var(--navy); 
+  font-size: 16px; 
+}
+
+.logo-text span {
+  color: var(--muted); 
+  font-size: 12px; 
+}
+
+.nav ul {
+   display: flex; 
+   gap: 4px; 
+}
+
+.nav a {
+  display: block; padding: 8px 12px; 
+  border-radius: 6px;
+  font-size: 14px; font-weight: 500; 
+  color: rgba(18,26,51,.75);
+  transition: background-color 0.5s, color 0.5s;
+}
+
+.nav a:hover {
+  background: var(--accent); 
+  color: var(--primary); 
+}
