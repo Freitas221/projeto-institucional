@@ -268,3 +268,25 @@ main .badge {
   border-radius: 50%; 
   background: var(--gold); 
 }
+
+
+.hero p { 
+  margin-top: 20px; 
+  font-size: 18px; 
+  color: rgb(255, 255, 255); 
+  max-width: 560px; 
+}
+
+div .stats {
+  background-color: #0b1846b7;
+  text-align: center;
+  border-radius: 10px;
+  max-width: 370px;
+  padding: 10px;
+  display: flex;
+  color: #ffffff;
+  gap: 40px; 
+  margin-top: 40px;  
+  padding-top: 24px;
+  transition: background-color 0.5s, color 0.5s;
+}
