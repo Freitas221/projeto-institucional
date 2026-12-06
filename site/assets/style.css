@@ -215,3 +215,30 @@ ul {
   background: var(--accent); 
   color: var(--primary); 
 }
+
+/* ---------- Hero ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 15px;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.prancheta-bg {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.prancheta-bg::before {
+  content: ''; 
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--navy) 0%, rgba(11,24,70,.85) 50%, rgba(11,24,70,.3) 100%);
+}
