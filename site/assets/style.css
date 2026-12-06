@@ -242,3 +242,29 @@ ul {
   z-index: -1;
   background: linear-gradient(90deg, var(--navy) 0%, rgba(11,24,70,.85) 50%, rgba(11,24,70,.3) 100%);
 }
+
+.hero .container {
+  padding-block: 112px; 
+}
+
+.hero-content {
+  max-width: 640px;
+}
+
+main .badge {
+  display: inline-flex;
+  align-items: center; gap: 8px;
+  padding: 4px 12px;
+  margin-bottom: 16px; border-radius: 999px;
+  border: 1px solid rgba(255, 252, 252, 0.438); 
+  background: rgba(53, 49, 49, 0.315);
+  font-size: 12px; 
+  font-style: italic;
+}
+
+.badge-dot {
+  width: 6px; 
+  height: 6px; 
+  border-radius: 50%; 
+  background: var(--gold); 
+}
