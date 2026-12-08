@@ -290,3 +290,19 @@ div .stats {
   padding-top: 24px;
   transition: background-color 0.5s, color 0.5s;
 }
+
+div .stats:hover {
+  background-color: #081236fb;
+  cursor: pointer;
+  color: var(--bg);
+}
+
+.stats strong {
+   display: block; 
+   font-size: 24px; 
+}
+
+.stats span { 
+  font-size: 12px; 
+  color: rgb(255, 255, 255); 
+}
